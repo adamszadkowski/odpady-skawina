@@ -1,336 +1,426 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Harmonogram odbioru odpadów - Gmina Skawina 2027</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f1">
+    <title>Harmonogram odbioru odpadów 2027 · Gmina Skawina</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            padding: 20px;
-        }
-        
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        
-        header {
-            text-align: center;
-            color: white;
-            padding: 40px 20px;
-        }
-        
-        header h1 {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
-        }
-        
-        header p {
-            font-size: 1.2rem;
-            opacity: 0.9;
+        :root {
+            color-scheme: light;
+            --page: #f6f7f1;
+            --surface: #fff;
+            --ink: #17241e;
+            --muted: #4e6056;
+            --line: #d7dfd4;
+            --green: #164c36;
+            --accent: #d8ef93;
+            font-family: system-ui, sans-serif;
+            color: var(--ink);
+            background: var(--page);
         }
 
-        .instructions {
-            color: white;
-            font-size: 1rem;
-            margin-top: 20px;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-            opacity: 0.95;
-            line-height: 1.6;
+        *, *::before, *::after { box-sizing: border-box; }
+        body, h1, h2, p, ul { margin: 0; }
+        body { line-height: 1.55; }
+        ul { padding: 0; list-style: none; }
+        a { color: var(--green); }
+        a:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+
+        .wrap {
+            width: min(1120px, calc(100% - 64px));
+            margin-inline: auto;
         }
 
-        .legend {
-            background: white;
-            border-radius: 15px;
-            padding: 30px;
-            margin-bottom: 30px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
-        }
+        .site-header { border-bottom: 1px solid var(--line); }
 
-        .legend h2 {
-            color: #333;
-            margin-bottom: 20px;
-            font-size: 1.3rem;
-        }
-
-        .legend-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 12px;
-        }
-
-        @media (max-width: 1024px) {
-            .legend-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (max-width: 640px) {
-            .legend-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-        
-        .legend-item {
+        .site-header .wrap {
             display: flex;
             align-items: center;
-            gap: 12px;
-            padding: 12px 16px;
-            background: #f8f9fa;
-            border-radius: 8px;
-            font-size: 0.95rem;
+            justify-content: space-between;
+            gap: 20px;
+            min-height: 72px;
         }
 
-        .legend-item span:first-child {
-            font-size: 1.3rem;
-            min-width: 24px;
-            text-align: center;
-        }
-
-        .legend-item span:nth-child(2) {
-            flex: 1;
-        }
-
-        .legend-item .time {
-            color: #666;
-            font-size: 0.85rem;
-            font-weight: 600;
-            background: white;
-            padding: 4px 10px;
-            border-radius: 6px;
-        }
-        
-        .locations-container {
-            background: white;
-            border-radius: 15px;
-            padding: 30px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
-        }
-
-        .locations-container h2 {
-            color: #333;
-            margin-bottom: 25px;
-            font-size: 1.5rem;
-        }
-
-        .location-list {
+        .brand {
             display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 750;
+            letter-spacing: -.025em;
+        }
+
+        .brand-mark {
+            display: grid;
+            width: 34px;
+            height: 34px;
+            place-items: center;
+            border-radius: 9px;
+            color: var(--accent);
+            background: var(--green);
+        }
+
+        .calendar-icon {
+            position: relative;
+            width: 16px;
+            height: 15px;
+            border: 1.5px solid currentColor;
+            border-radius: 3px;
+            background: linear-gradient(currentColor, currentColor) 0 4px / 100% 1.5px no-repeat;
+        }
+
+        .calendar-icon::before,
+        .calendar-icon::after {
+            position: absolute;
+            top: -3px;
+            width: 1.5px;
+            height: 5px;
+            border-radius: 2px;
+            background: currentColor;
+            content: "";
+        }
+
+        .calendar-icon::before { left: 3px; }
+        .calendar-icon::after { right: 3px; }
+
+        nav {
+            display: flex;
+            gap: clamp(16px, 3vw, 36px);
+            font-size: .875rem;
+            font-weight: 650;
+        }
+
+        nav a { text-decoration: none; }
+        nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
+
+        .hero {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(280px, 36%);
+            align-items: center;
+            gap: clamp(32px, 5vw, 72px);
+            padding-block: clamp(36px, 6vw, 82px);
+        }
+
+        .eyebrow {
+            color: var(--green);
+            font-size: .75rem;
+            font-weight: 750;
+            letter-spacing: .13em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            max-width: 13ch;
+            margin-block: 12px 20px;
+            font-size: clamp(2.5rem, 5.6vw, 5.25rem);
+            font-weight: 780;
+            letter-spacing: -.045em;
+            line-height: .99;
+            text-wrap: balance;
+        }
+
+        .intro {
+            max-width: 47ch;
+            color: var(--muted);
+            font-size: clamp(1rem, 1.6vw, 1.125rem);
+        }
+
+        .year-card {
+            position: relative;
+            isolation: isolate;
+            display: flex;
+            min-height: 246px;
             flex-direction: column;
-            gap: 12px;
+            justify-content: space-between;
+            overflow: hidden;
+            padding: clamp(22px, 3vw, 36px);
+            border-radius: 16px;
+            color: var(--accent);
+            background: #103c2d;
+        }
+
+        .year-card::before {
+            position: absolute;
+            z-index: -1;
+            inset: 0 0 0 38%;
+            background:
+                linear-gradient(to right, #103c2d, transparent 80%),
+                repeating-linear-gradient(to right, transparent 0 31px, #d8ef9329 31px 32px),
+                repeating-linear-gradient(to bottom, transparent 0 31px, #d8ef9329 31px 32px);
+            content: "";
+        }
+
+        .year {
+            font-size: clamp(4.5rem, 8.6vw, 8.25rem);
+            font-weight: 760;
+            letter-spacing: -.065em;
+            line-height: .85;
+            font-variant-numeric: lining-nums tabular-nums;
+        }
+
+        .year-date {
+            align-self: flex-start;
+            padding-top: 12px;
+            border-top: 1px solid #d8ef9366;
+            color: #e4eedb;
+            font-size: .875rem;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(280px, 32%);
+            align-items: start;
+            gap: clamp(24px, 4vw, 56px);
+        }
+
+        h2 {
+            font-weight: 750;
+            letter-spacing: -.035em;
+            line-height: 1.15;
+        }
+
+        .locations h2 {
+            margin-bottom: 18px;
+            font-size: clamp(1.55rem, 3vw, 2.25rem);
         }
 
         .location-row {
-            display: flex;
-            flex-wrap: wrap;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
             align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            padding: 15px 20px;
-            background: #f8f9fa;
-            border-radius: 10px;
-            transition: background 0.2s ease;
+            gap: 16px;
+            min-height: 69px;
+            padding-block: 11px;
+            border-top: 1px solid var(--line);
         }
 
-        .location-row:hover {
-            background: #e9ecef;
+        .location-row:last-child { border-bottom: 1px solid var(--line); }
+
+        .location-name { font-weight: 700; }
+        .location-detail { display: block; color: var(--muted); font-size: .875rem; }
+
+        .subscribe {
+            display: inline-flex;
+            min-height: 44px;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 8px 13px;
+            border: 1px solid #b8c9bc;
+            border-radius: 8px;
+            background: var(--surface);
+            font-size: .875rem;
+            font-weight: 680;
+            text-decoration: none;
+            transition: background-color .15s, color .15s, border-color .15s;
         }
 
-        .location-name {
-            display: flex;
-            flex-wrap: wrap;
+        .subscribe:hover {
+            border-color: var(--green);
+            color: var(--surface);
+            background: var(--green);
+        }
+
+        .legend {
+            padding: clamp(18px, 2.5vw, 28px);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            background: var(--surface);
+        }
+
+        .legend h2 { font-size: 1.25rem; }
+        .legend p { margin-top: 5px; color: var(--muted); font-size: .875rem; }
+        .legend ul { margin-top: 15px; }
+
+        .legend-item {
+            display: grid;
+            grid-template-columns: 10px minmax(0, 1fr) auto;
             align-items: center;
             gap: 10px;
-            color: #333;
-            font-weight: 500;
-            font-size: 1.05rem;
+            padding-block: 11px;
+            border-top: 1px solid var(--line);
+            font-size: .875rem;
         }
 
-        .subscribe-btn {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            text-decoration: none;
-            padding: 10px 24px;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            transition: opacity 0.3s ease, transform 0.2s ease;
-            white-space: nowrap;
+        .legend-item:last-child { padding-bottom: 0; }
+
+        .legend-item::before {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: var(--dot);
+            content: "";
         }
 
-        .subscribe-btn:hover {
-            opacity: 0.9;
-            transform: translateY(-2px);
+        .legend time {
+            color: var(--muted);
+            font-weight: 650;
+            font-variant-numeric: tabular-nums;
         }
 
-        footer {
-            text-align: center;
-            color: white;
-            padding: 40px 20px;
-            opacity: 0.8;
-        }
-        
-        footer a {
-            color: white;
+        .site-footer {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px 48px;
+            margin-top: clamp(36px, 6vw, 72px);
+            padding-block: 24px 36px;
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+            font-size: .875rem;
         }
 
-        .disclaimer {
-            background: rgba(255,255,255,0.15);
-            border-left: 4px solid rgba(255,255,255,0.5);
-            padding: 12px 16px;
-            margin-top: 20px;
-            border-radius: 4px;
-            font-size: 0.85rem;
-            line-height: 1.5;
+        .site-footer p + p { margin-top: 6px; }
+        .site-footer strong { color: var(--ink); }
+        .site-footer a { text-underline-offset: .18em; overflow-wrap: anywhere; }
+
+        @media (max-width: 760px) {
+            .wrap { width: calc(100% - 40px); }
+            .hero, .content { grid-template-columns: minmax(0, 1fr); }
+            .hero { gap: 24px; }
+            .year-card {
+                min-height: 0;
+                flex-direction: row;
+                flex-wrap: wrap;
+                align-items: end;
+                gap: 16px 22px;
+            }
+            .year-date { align-self: auto; }
+            .content { gap: 28px; }
+        }
+
+        @media (max-width: 480px) {
+            .site-header .wrap { min-height: 60px; }
+            nav a:last-child { display: none; }
+            .site-footer { grid-template-columns: minmax(0, 1fr); }
+            .location-row { gap: 10px; }
+            .subscribe { padding-inline: 9px; gap: 6px; }
+            .subscribe .calendar-icon { display: none; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .subscribe { transition: none; }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>🗓️ Harmonogram odbioru odpadów</h1>
-            <p>Gmina Skawina - rok 2027</p>
-            <p class="instructions">
-                Kliknij przycisk przy swojej lokalizacji, aby automatycznie dodać harmonogram do kalendarza. Otrzymasz przypomnienia dzień przed każdym odbiorem.
+    <header class="site-header">
+        <div class="wrap">
+            <p class="brand">
+                <span class="brand-mark" aria-hidden="true"><span class="calendar-icon"></span></span>
+                Odpady Skawina
             </p>
-        </header>
-        
-        <div class="legend">
-            <h2>📋 Legenda - typy odpadów i godziny</h2>
-            <div class="legend-grid">
-                <div class="legend-item">
-                    <span>🗑️</span>
-                    <span>Zmieszane i BIO</span>
-                    <span class="time">6:00</span>
-                </div>
-                <div class="legend-item">
-                    <span>♻️</span>
-                    <span>Surowce wtórne</span>
-                    <span class="time">6:15</span>
-                </div>
-                <div class="legend-item">
-                    <span>🌿</span>
-                    <span>Odpady zielone</span>
-                    <span class="time">6:30</span>
-                </div>
-                <div class="legend-item">
-                    <span>👕</span>
-                    <span>Odzież i tekstylia</span>
-                    <span class="time">6:45</span>
-                </div>
-                <div class="legend-item">
-                    <span>🛋️</span>
-                    <span>Wielkogabarytowe</span>
-                    <span class="time">7:00</span>
-                </div>
-                <div class="legend-item">
-                    <span>🎄</span>
-                    <span>Choinki</span>
-                    <span class="time">7:15</span>
-                </div>
-            </div>
+            <nav aria-label="Na tej stronie">
+                <a href="#miejscowosci">Miejscowości</a>
+                <a href="#rodzaje-odpadow">Rodzaje odpadów</a>
+            </nav>
         </div>
-        
-        <div class="locations-container">
-            <h2>📍 Wybierz swoją lokalizację</h2>
-            <div class="location-list">
-                <div class="location-row">
-                    <div class="location-name">
-                        <span>Borek Szlachecki</span>
-                    </div>
-                    <a href="webcal://adamszadkowski.github.io/odpady-skawina/Borek_Szlachecki.ics" class="subscribe-btn">
-                        📅 Subskrybuj
-                    </a>
-                </div>
-                <div class="location-row">
-                    <div class="location-name">
-                        <span>Facimiech</span>
-                    </div>
-                    <a href="webcal://adamszadkowski.github.io/odpady-skawina/Facimiech.ics" class="subscribe-btn">
-                        📅 Subskrybuj
-                    </a>
-                </div>
-                <div class="location-row">
-                    <div class="location-name">
-                        <span>Jaśkowice</span>
-                    </div>
-                    <a href="webcal://adamszadkowski.github.io/odpady-skawina/Jaskowice.ics" class="subscribe-btn">
-                        📅 Subskrybuj
-                    </a>
-                </div>
-                <div class="location-row">
-                    <div class="location-name">
-                        <span>Ochodza</span>
-                    </div>
-                    <a href="webcal://adamszadkowski.github.io/odpady-skawina/Ochodza.ics" class="subscribe-btn">
-                        📅 Subskrybuj
-                    </a>
-                </div>
-                <div class="location-row">
-                    <div class="location-name">
-                        <span>Pozowice</span>
-                    </div>
-                    <a href="webcal://adamszadkowski.github.io/odpady-skawina/Pozowice.ics" class="subscribe-btn">
-                        📅 Subskrybuj
-                    </a>
-                </div>
-                <div class="location-row">
-                    <div class="location-name">
-                        <span>Radziszów – strona Skawinki, gdzie znajduje się kościół</span>
-                    </div>
-                    <a href="webcal://adamszadkowski.github.io/odpady-skawina/Radziszow_Kosciol.ics" class="subscribe-btn">
-                        📅 Subskrybuj
-                    </a>
-                </div>
-                <div class="location-row">
-                    <div class="location-name">
-                        <span>Radziszów – strona Skawinki, gdzie znajduje się PKP</span>
-                    </div>
-                    <a href="webcal://adamszadkowski.github.io/odpady-skawina/Radziszow_PKP.ics" class="subscribe-btn">
-                        📅 Subskrybuj
-                    </a>
-                </div>
-                <div class="location-row">
-                    <div class="location-name">
-                        <span>Wielkie Drogi</span>
-                    </div>
-                    <a href="webcal://adamszadkowski.github.io/odpady-skawina/Wielkie_Drogi.ics" class="subscribe-btn">
-                        📅 Subskrybuj
-                    </a>
-                </div>
-                <div class="location-row">
-                    <div class="location-name">
-                        <span>Zelczyna + Krzęcin Działy</span>
-                    </div>
-                    <a href="webcal://adamszadkowski.github.io/odpady-skawina/Zelczyna_Krzecin_Dzialy.ics" class="subscribe-btn">
-                        📅 Subskrybuj
-                    </a>
-                </div>
+    </header>
+
+    <main class="wrap">
+        <section class="hero" aria-labelledby="tytul">
+            <div>
+                <p class="eyebrow">Sołectwa gminy Skawina</p>
+                <h1 id="tytul">Harmonogram odbioru odpadów</h1>
+                <p class="intro">Dodaj harmonogram swojej miejscowości do kalendarza. Wydarzenia mają przypomnienie dzień przed odbiorem.</p>
             </div>
+            <div class="year-card">
+                <p class="year">2027</p>
+                <p class="year-date">Od 1 stycznia</p>
+            </div>
+        </section>
+
+        <div class="content">
+            <section class="locations" aria-labelledby="miejscowosci">
+                <h2 id="miejscowosci">Wybierz miejscowość</h2>
+                <ul>
+                    <li class="location-row">
+                        <p class="location-name" id="borek">Borek Szlachecki</p>
+                        <a class="subscribe" href="webcal://adamszadkowski.github.io/odpady-skawina/Borek_Szlachecki.ics" aria-labelledby="subscribe-borek borek">
+                            <span class="calendar-icon" aria-hidden="true"></span><span id="subscribe-borek">Subskrybuj</span>
+                        </a>
+                    </li>
+                    <li class="location-row">
+                        <p class="location-name" id="facimiech">Facimiech</p>
+                        <a class="subscribe" href="webcal://adamszadkowski.github.io/odpady-skawina/Facimiech.ics" aria-labelledby="subscribe-facimiech facimiech">
+                            <span class="calendar-icon" aria-hidden="true"></span><span id="subscribe-facimiech">Subskrybuj</span>
+                        </a>
+                    </li>
+                    <li class="location-row">
+                        <p class="location-name" id="jaskowice">Jaśkowice</p>
+                        <a class="subscribe" href="webcal://adamszadkowski.github.io/odpady-skawina/Jaskowice.ics" aria-labelledby="subscribe-jaskowice jaskowice">
+                            <span class="calendar-icon" aria-hidden="true"></span><span id="subscribe-jaskowice">Subskrybuj</span>
+                        </a>
+                    </li>
+                    <li class="location-row">
+                        <p class="location-name" id="ochodza">Ochodza</p>
+                        <a class="subscribe" href="webcal://adamszadkowski.github.io/odpady-skawina/Ochodza.ics" aria-labelledby="subscribe-ochodza ochodza">
+                            <span class="calendar-icon" aria-hidden="true"></span><span id="subscribe-ochodza">Subskrybuj</span>
+                        </a>
+                    </li>
+                    <li class="location-row">
+                        <p class="location-name" id="pozowice">Pozowice</p>
+                        <a class="subscribe" href="webcal://adamszadkowski.github.io/odpady-skawina/Pozowice.ics" aria-labelledby="subscribe-pozowice pozowice">
+                            <span class="calendar-icon" aria-hidden="true"></span><span id="subscribe-pozowice">Subskrybuj</span>
+                        </a>
+                    </li>
+                    <li class="location-row">
+                        <div id="radziszow-kosciol">
+                            <p class="location-name">Radziszów</p>
+                            <p class="location-detail">Po stronie Skawinki, gdzie jest kościół</p>
+                        </div>
+                        <a class="subscribe" href="webcal://adamszadkowski.github.io/odpady-skawina/Radziszow_Kosciol.ics" aria-labelledby="subscribe-radziszow-kosciol radziszow-kosciol">
+                            <span class="calendar-icon" aria-hidden="true"></span><span id="subscribe-radziszow-kosciol">Subskrybuj</span>
+                        </a>
+                    </li>
+                    <li class="location-row">
+                        <div id="radziszow-pkp">
+                            <p class="location-name">Radziszów</p>
+                            <p class="location-detail">Po stronie Skawinki, gdzie jest stacja PKP</p>
+                        </div>
+                        <a class="subscribe" href="webcal://adamszadkowski.github.io/odpady-skawina/Radziszow_PKP.ics" aria-labelledby="subscribe-radziszow-pkp radziszow-pkp">
+                            <span class="calendar-icon" aria-hidden="true"></span><span id="subscribe-radziszow-pkp">Subskrybuj</span>
+                        </a>
+                    </li>
+                    <li class="location-row">
+                        <p class="location-name" id="wielkie-drogi">Wielkie Drogi</p>
+                        <a class="subscribe" href="webcal://adamszadkowski.github.io/odpady-skawina/Wielkie_Drogi.ics" aria-labelledby="subscribe-wielkie-drogi wielkie-drogi">
+                            <span class="calendar-icon" aria-hidden="true"></span><span id="subscribe-wielkie-drogi">Subskrybuj</span>
+                        </a>
+                    </li>
+                    <li class="location-row">
+                        <p class="location-name" id="zelczyna">Zelczyna + Krzęcin Działy</p>
+                        <a class="subscribe" href="webcal://adamszadkowski.github.io/odpady-skawina/Zelczyna_Krzecin_Dzialy.ics" aria-labelledby="subscribe-zelczyna zelczyna">
+                            <span class="calendar-icon" aria-hidden="true"></span><span id="subscribe-zelczyna">Subskrybuj</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="legend" aria-labelledby="rodzaje-odpadow">
+                <h2 id="rodzaje-odpadow">Rodzaje odpadów</h2>
+                <p>Godziny wpisów w kalendarzu</p>
+                <ul>
+                    <li class="legend-item" style="--dot: #626963"><span>Zmieszane i BIO</span><time datetime="06:00">6:00</time></li>
+                    <li class="legend-item" style="--dot: #3970a2"><span>Surowce wtórne</span><time datetime="06:15">6:15</time></li>
+                    <li class="legend-item" style="--dot: #698334"><span>Odpady zielone</span><time datetime="06:30">6:30</time></li>
+                    <li class="legend-item" style="--dot: #9874a3"><span>Odzież i tekstylia</span><time datetime="06:45">6:45</time></li>
+                    <li class="legend-item" style="--dot: #b16a3f"><span>Wielkogabarytowe</span><time datetime="07:00">7:00</time></li>
+                    <li class="legend-item" style="--dot: #22765f"><span>Choinki</span><time datetime="07:15">7:15</time></li>
+                </ul>
+            </section>
         </div>
-        
-        <footer>
-            <p>Źródło danych: Miejski Zakład Usługowy Sp. z o.o. w Skawinie</p>
-            <p>Harmonogram na 2027 rok obowiązuje od 1 stycznia 2027 r.</p>
-            <p style="margin-top: 15px; font-size: 0.8rem;">
-                Kontakt: tel. 12 276 58 33 | e-mail: bok@mzu.gminaskawina.pl
-            </p>
-            <div class="disclaimer">
-                ⚠️ To nie jest oficjalny kalendarz. Autor strony nie ponosi odpowiedzialności za błędne daty.
-                Zawsze sprawdzaj aktualne informacje na stronie gminy lub u operatora odbioru odpadów.
-            </div>
-        </footer>
-    </div>
+    </main>
+
+    <footer class="site-footer wrap">
+        <div>
+            <p><strong>Miejski Zakład Usługowy Sp. z o.o. w Skawinie</strong></p>
+            <p>Źródło danych i kontakt w sprawie odbioru odpadów</p>
+            <p><a href="tel:+48122765833">12 276 58 33</a> · <a href="mailto:bok@mzu.gminaskawina.pl">bok@mzu.gminaskawina.pl</a></p>
+        </div>
+        <div>
+            <p><strong>Kalendarz nieoficjalny</strong></p>
+            <p>Aktualne terminy potwierdzisz na stronie gminy lub u operatora odbioru odpadów. Autor strony nie odpowiada za błędne daty.</p>
+        </div>
+    </footer>
 </body>
 </html>
