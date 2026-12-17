@@ -1,10 +1,11 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Gmina Skawina//Harmonogram Odpadów 2026//PL
+PRODID:-//Gmina Skawina//Harmonogram Odpadów 2026–2027//PL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Odpady - Borek Szlachecki
-X-WR-CALDESC:Harmonogram odbioru odpadów komunalnych w sołectwie Borek Szlachecki, Gmina Skawina 2026
+X-WR-CALDESC:Harmonogram odbioru odpadów komunalnych w sołectwie Borek Sz
+ lachecki, Gmina Skawina 2026–2027
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VTIMEZONE
 TZID:Europe/Warsaw
@@ -1109,6 +1110,1162 @@ BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
 DESCRIPTION:Jutro odbiór: Choinki
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1d0bfb2948ce5fc4d29b2873903e21f7@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270104T060000
+DTEND;TZID=Europe/Warsaw:20270104T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85b8f18bfb24df517b743f8870f88de3@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270104T061500
+DTEND;TZID=Europe/Warsaw:20270104T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Borek Szlach
+ ecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bc1fb8e697f1944ef5b68d5f38246cba@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270118T060000
+DTEND;TZID=Europe/Warsaw:20270118T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:102011b9e152aba0267f13d4725be28d@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270201T060000
+DTEND;TZID=Europe/Warsaw:20270201T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:73c41e17a3b4616b304a19da2838d8fd@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270201T061500
+DTEND;TZID=Europe/Warsaw:20270201T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Borek Szlach
+ ecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:90123cb3bae24fb50f9afd76c563d6f4@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270201T064500
+DTEND;TZID=Europe/Warsaw:20270201T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Borek Sz
+ lachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b8d2815a3cd07415c0a58d80f2232e68@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270201T071500
+DTEND;TZID=Europe/Warsaw:20270201T073000
+SUMMARY:🎄 Choinki
+DESCRIPTION:Odbiór odpadów - Choinki\nMiejscowość: Borek Szlachecki\nGm
+ ina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Choinki
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Choinki
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3965f818af2962db13ac0367f384387f@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270215T060000
+DTEND;TZID=Europe/Warsaw:20270215T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e886e68607c7085befcf27f4a0b3d3d1@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270301T060000
+DTEND;TZID=Europe/Warsaw:20270301T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4151ffe000da305fd359849eec935895@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270301T061500
+DTEND;TZID=Europe/Warsaw:20270301T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Borek Szlach
+ ecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bedeeac1d5abad0da2df893ecd465188@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270301T070000
+DTEND;TZID=Europe/Warsaw:20270301T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Bore
+ k Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:59f0da38543f20ecbd09862483b348a1@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270315T060000
+DTEND;TZID=Europe/Warsaw:20270315T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:377d944ecbd169461d0cce1ebbc9d511@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270331T060000
+DTEND;TZID=Europe/Warsaw:20270331T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina\nTrzeci termin odbioru odpadów zmieszanych dot
+ yczy mieszkańców oraz podmiotów gospodarczych z deklaracją co dwa tygo
+ dnie.
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a961e628b849e00fa041785ea495363c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270405T061500
+DTEND;TZID=Europe/Warsaw:20270405T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Borek Szlach
+ ecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d13f6d35609805e2671b4317baf2a53c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270412T060000
+DTEND;TZID=Europe/Warsaw:20270412T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:665e50f25b96712063dbb6738b4a2a7a@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270412T063000
+DTEND;TZID=Europe/Warsaw:20270412T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:67fcd1a7343b0eb458c5db87c5f906aa@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270426T060000
+DTEND;TZID=Europe/Warsaw:20270426T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:784140b74621a26fc9ef0aec0783af60@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270426T063000
+DTEND;TZID=Europe/Warsaw:20270426T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1e8b516aefdf9d68de4ee16c517799e4@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270504T061500
+DTEND;TZID=Europe/Warsaw:20270504T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Borek Szlach
+ ecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c52fe30fe796941d9996b6d0877d4625@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270504T064500
+DTEND;TZID=Europe/Warsaw:20270504T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Borek Sz
+ lachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b6f79a610b939e21e6f65e81e5cf76d2@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270510T060000
+DTEND;TZID=Europe/Warsaw:20270510T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0816ce2d90804f14303d81b44232f158@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270510T063000
+DTEND;TZID=Europe/Warsaw:20270510T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b2cd4aa01d0c32e4b0401a8f76a88c1@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270524T060000
+DTEND;TZID=Europe/Warsaw:20270524T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3c25230420535442de81608cdc8b4cab@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270524T063000
+DTEND;TZID=Europe/Warsaw:20270524T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:47310ceedc151e5d1ee96e32efd64b71@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270607T060000
+DTEND;TZID=Europe/Warsaw:20270607T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cc88b640a64ef41814d24fc307a7dbd0@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270607T061500
+DTEND;TZID=Europe/Warsaw:20270607T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Borek Szlach
+ ecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c6cab8141c7800ce2d25a5f8a8916568@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270607T063000
+DTEND;TZID=Europe/Warsaw:20270607T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9bec523eababce9b5c330d0097f857be@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270607T070000
+DTEND;TZID=Europe/Warsaw:20270607T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Bore
+ k Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:10f7a96d43c3bf4f8bb6fcfd88d2d5ff@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270621T060000
+DTEND;TZID=Europe/Warsaw:20270621T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff7b15a6ebd815cb7c2cf4fe41c60a10@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270621T063000
+DTEND;TZID=Europe/Warsaw:20270621T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7d41f2bb32b3e405e5b6f28adfa0ba67@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270705T060000
+DTEND;TZID=Europe/Warsaw:20270705T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c13a82856ccde2838bc6eeda7b63bace@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270705T061500
+DTEND;TZID=Europe/Warsaw:20270705T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Borek Szlach
+ ecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c1eebe94891e88e1dea42075dd2718f7@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270705T063000
+DTEND;TZID=Europe/Warsaw:20270705T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:92838c87e8e8524b0f72fe3ff99062be@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270719T060000
+DTEND;TZID=Europe/Warsaw:20270719T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:01b1a2ceb04f2a4492b2c0ed9e095231@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270719T063000
+DTEND;TZID=Europe/Warsaw:20270719T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0d4cca3f554ebed81209a0f2bc3ca8cb@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270802T060000
+DTEND;TZID=Europe/Warsaw:20270802T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5b4467cfd18bd73b563fa7ea45a19481@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270802T061500
+DTEND;TZID=Europe/Warsaw:20270802T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Borek Szlach
+ ecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:480cd2a3c093646329a4192a660cfef1@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270802T063000
+DTEND;TZID=Europe/Warsaw:20270802T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3787a396a68f93c3e322b8da9dddc813@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270802T064500
+DTEND;TZID=Europe/Warsaw:20270802T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Borek Sz
+ lachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bd3d8d3c6ec5d22e03440050353107ba@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270816T060000
+DTEND;TZID=Europe/Warsaw:20270816T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:400c9ae751e7eb9f5733a628c300afb3@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270816T063000
+DTEND;TZID=Europe/Warsaw:20270816T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9f36ba9da3ba1fb11b6a4be4cd79c41b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270830T060000
+DTEND;TZID=Europe/Warsaw:20270830T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina\nTrzeci termin odbioru odpadów zmieszanych dot
+ yczy mieszkańców oraz podmiotów gospodarczych z deklaracją co dwa tygo
+ dnie.
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a632845fd05e28ea95937a6c3441da31@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270830T063000
+DTEND;TZID=Europe/Warsaw:20270830T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6de76e6127c871d544e394e7133a11c4@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270906T061500
+DTEND;TZID=Europe/Warsaw:20270906T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Borek Szlach
+ ecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:328440e7d7bc35ced033a4ef76e11206@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270906T070000
+DTEND;TZID=Europe/Warsaw:20270906T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Bore
+ k Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f0d6f327e27736e188c8722d432a63fc@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270913T060000
+DTEND;TZID=Europe/Warsaw:20270913T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:884f0708aa5360a97471fedc72bd596f@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270913T063000
+DTEND;TZID=Europe/Warsaw:20270913T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d85a3ee31b1148a97f8598b680f44f97@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270927T060000
+DTEND;TZID=Europe/Warsaw:20270927T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:39a23d107585eec2e814a2e47347fd01@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270927T063000
+DTEND;TZID=Europe/Warsaw:20270927T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a37661dbcea0895da215c28f5645d62d@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271004T061500
+DTEND;TZID=Europe/Warsaw:20271004T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Borek Szlach
+ ecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f9630e5404453d40e5c084e27d02b0c7@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271011T060000
+DTEND;TZID=Europe/Warsaw:20271011T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:be13e15183900700fb28977ac7877b2e@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271011T063000
+DTEND;TZID=Europe/Warsaw:20271011T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e4c3364be86f6ec2402627e145adce83@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271025T060000
+DTEND;TZID=Europe/Warsaw:20271025T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f94e79a39d09ca9420775b763f77386b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271025T063000
+DTEND;TZID=Europe/Warsaw:20271025T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:003b57421b3458328a58aac31f39a666@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271102T061500
+DTEND;TZID=Europe/Warsaw:20271102T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Borek Szlach
+ ecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b2f7668cc8e2a9934351855098921196@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271102T064500
+DTEND;TZID=Europe/Warsaw:20271102T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Borek Sz
+ lachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:95d8997ea831a943ec5412f46ec914a2@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271108T060000
+DTEND;TZID=Europe/Warsaw:20271108T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:33751977893751c62044454107ed22e9@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271108T063000
+DTEND;TZID=Europe/Warsaw:20271108T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3aa32e52146b7c05be20e0a873deae35@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271122T060000
+DTEND;TZID=Europe/Warsaw:20271122T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fab7b1f4d145f3a545557e54e4991512@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271122T063000
+DTEND;TZID=Europe/Warsaw:20271122T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Borek Szlache
+ cki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:643d79afdbde028532c216595c129da2@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271206T060000
+DTEND;TZID=Europe/Warsaw:20271206T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:43bb7ece872e49172e9f1a5812cbbb67@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271206T061500
+DTEND;TZID=Europe/Warsaw:20271206T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Borek Szlach
+ ecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5ff8a88d3dab06ab17628b610ecfb106@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271206T070000
+DTEND;TZID=Europe/Warsaw:20271206T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Bore
+ k Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c788dccd75f6f93b70d225b59a22cc47@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271220T060000
+DTEND;TZID=Europe/Warsaw:20271220T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Borek
+  Szlachecki\nGmina Skawina
+LOCATION:Borek Szlachecki\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
 END:VALARM
 END:VEVENT
 END:VCALENDAR

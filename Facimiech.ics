@@ -1,10 +1,11 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Gmina Skawina//Harmonogram Odpadów 2026//PL
+PRODID:-//Gmina Skawina//Harmonogram Odpadów 2026–2027//PL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Odpady - Facimiech
-X-WR-CALDESC:Harmonogram odbioru odpadów komunalnych w sołectwie Facimiech, Gmina Skawina 2026
+X-WR-CALDESC:Harmonogram odbioru odpadów komunalnych w sołectwie Facimiec
+ h, Gmina Skawina 2026–2027
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VTIMEZONE
 TZID:Europe/Warsaw
@@ -1126,6 +1127,1160 @@ BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
 DESCRIPTION:Jutro odbiór: Choinki
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e6bbcc1c235df5f6fe4ed21e1c539c47@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270107T060000
+DTEND;TZID=Europe/Warsaw:20270107T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1e493315d1adad97881f0e45017c2c98@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270107T061500
+DTEND;TZID=Europe/Warsaw:20270107T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Facimiech\nG
+ mina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bde9e7fe0b9fa76530e5b1663f7bb43a@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270120T060000
+DTEND;TZID=Europe/Warsaw:20270120T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0e13d61c691be25c0badb8728afe0771@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270203T060000
+DTEND;TZID=Europe/Warsaw:20270203T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6fa60d8c87163aa4e5a3bf98daba5358@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270203T061500
+DTEND;TZID=Europe/Warsaw:20270203T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Facimiech\nG
+ mina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:86c101b2269404e60967d091352e793e@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270203T064500
+DTEND;TZID=Europe/Warsaw:20270203T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Facimiec
+ h\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b81955bafd9bd2e734c48aac1f543e35@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270203T071500
+DTEND;TZID=Europe/Warsaw:20270203T073000
+SUMMARY:🎄 Choinki
+DESCRIPTION:Odbiór odpadów - Choinki\nMiejscowość: Facimiech\nGmina Ska
+ wina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Choinki
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Choinki
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8130b3006d3056493ed72ef283200f2b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270217T060000
+DTEND;TZID=Europe/Warsaw:20270217T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b68148a7cd22ae1315b3954e53def97@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270303T060000
+DTEND;TZID=Europe/Warsaw:20270303T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f5f2a9a431a3131b1e1009c2e4b54766@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270303T061500
+DTEND;TZID=Europe/Warsaw:20270303T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Facimiech\nG
+ mina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2ee64c16b4b62aaf664c3527a47b37d7@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270303T070000
+DTEND;TZID=Europe/Warsaw:20270303T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Faci
+ miech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6baf3b9aa58f84132e9da7d1f47a561e@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270317T060000
+DTEND;TZID=Europe/Warsaw:20270317T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4ad415d31085bbdd610f5197a95c8652@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270331T060000
+DTEND;TZID=Europe/Warsaw:20270331T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina\nTrzeci termin odbioru odpadów zmieszanych dotyczy mi
+ eszkańców oraz podmiotów gospodarczych z deklaracją co dwa tygodnie.
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9c495f2d78ec846ee0fb99d99fcd0b72@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270407T061500
+DTEND;TZID=Europe/Warsaw:20270407T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Facimiech\nG
+ mina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7ed53944c6b02ac391a38155fb364c9b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270414T060000
+DTEND;TZID=Europe/Warsaw:20270414T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e8846b6c187ff5a1806fe64b32518e6@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270414T063000
+DTEND;TZID=Europe/Warsaw:20270414T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ea3b8802055d6e7b99e8747c3cf03092@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270428T060000
+DTEND;TZID=Europe/Warsaw:20270428T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eefda08c605127b603d7921afe2fa624@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270428T063000
+DTEND;TZID=Europe/Warsaw:20270428T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:478328b223dff3adbc82dcf37a0753b4@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270506T061500
+DTEND;TZID=Europe/Warsaw:20270506T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Facimiech\nG
+ mina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:21dd315057b614dec0caaec7b910208c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270506T064500
+DTEND;TZID=Europe/Warsaw:20270506T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Facimiec
+ h\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:810dce16df5c7082da5d0223054f0b4c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270512T060000
+DTEND;TZID=Europe/Warsaw:20270512T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d6a99aec7dcfd95f37bd0922a3252ac9@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270512T063000
+DTEND;TZID=Europe/Warsaw:20270512T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d798f91b0eff3572bfb4e7c657bb4f66@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270526T060000
+DTEND;TZID=Europe/Warsaw:20270526T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:935d0d72f1607039f50418bea12047b7@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270526T063000
+DTEND;TZID=Europe/Warsaw:20270526T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:45b1cc11c4507ce4631d086808078458@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270602T061500
+DTEND;TZID=Europe/Warsaw:20270602T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Facimiech\nG
+ mina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7de1d51a8527f3ca1645b62f7fa2b414@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270602T070000
+DTEND;TZID=Europe/Warsaw:20270602T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Faci
+ miech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:032267701695146d8968fb1c3a57273e@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270609T060000
+DTEND;TZID=Europe/Warsaw:20270609T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9f7d3b17ce50a659329f02669188ffdc@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270609T063000
+DTEND;TZID=Europe/Warsaw:20270609T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3dff7b1cac48bc9168b25050d0e0f0ef@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270623T060000
+DTEND;TZID=Europe/Warsaw:20270623T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d8f016bef461ece74419b8b6d546922@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270623T063000
+DTEND;TZID=Europe/Warsaw:20270623T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c642afb9489a754f042b865d610cc39e@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270707T060000
+DTEND;TZID=Europe/Warsaw:20270707T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a7a896e7f48ab7990f9e6dcfe95633f1@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270707T061500
+DTEND;TZID=Europe/Warsaw:20270707T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Facimiech\nG
+ mina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:935994445f4df76232a8c2ecad4e67ae@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270707T063000
+DTEND;TZID=Europe/Warsaw:20270707T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:46a6f5af3b63329b952dc194846955af@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270721T060000
+DTEND;TZID=Europe/Warsaw:20270721T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:262018092a1e34dbfb5812c14748581b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270721T063000
+DTEND;TZID=Europe/Warsaw:20270721T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bf234be097045e57a47d0a8d06a74a47@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270804T060000
+DTEND;TZID=Europe/Warsaw:20270804T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3ea6cb75b7f4e76e3742aaddd0037bef@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270804T061500
+DTEND;TZID=Europe/Warsaw:20270804T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Facimiech\nG
+ mina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff4a482d9734ecd004bd698067c9ab1f@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270804T063000
+DTEND;TZID=Europe/Warsaw:20270804T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f2702aa6b8e70286230627412f48969b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270804T064500
+DTEND;TZID=Europe/Warsaw:20270804T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Facimiec
+ h\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:34ef106f990245a2efbe1e50777b617b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270818T060000
+DTEND;TZID=Europe/Warsaw:20270818T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5bef395bbf00a2d3be995348226e8f10@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270818T063000
+DTEND;TZID=Europe/Warsaw:20270818T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6cdd907741e8325a16c3da34d5adc035@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270901T060000
+DTEND;TZID=Europe/Warsaw:20270901T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ac364155a1d6e8bbe73736b7f862baed@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270901T061500
+DTEND;TZID=Europe/Warsaw:20270901T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Facimiech\nG
+ mina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8a28b4b0cccd0ab5857faa21ef972298@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270901T063000
+DTEND;TZID=Europe/Warsaw:20270901T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60ec1fda6770647362d33b3f218cbbcc@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270901T070000
+DTEND;TZID=Europe/Warsaw:20270901T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Faci
+ miech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:434af1a40e93669e9636535035f63567@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270915T060000
+DTEND;TZID=Europe/Warsaw:20270915T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7803dab2423815472da458b66c1f8c64@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270915T063000
+DTEND;TZID=Europe/Warsaw:20270915T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:00ffe66ec599be43c7c2fa2b3e95895a@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270929T060000
+DTEND;TZID=Europe/Warsaw:20270929T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina\nTrzeci termin odbioru odpadów zmieszanych dotyczy mi
+ eszkańców oraz podmiotów gospodarczych z deklaracją co dwa tygodnie.
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5cb31a221ca988c486e2c1a2e8401a1f@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270929T063000
+DTEND;TZID=Europe/Warsaw:20270929T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f8e2dc2798ea54edf2555c1a50622738@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271006T061500
+DTEND;TZID=Europe/Warsaw:20271006T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Facimiech\nG
+ mina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b2b7d4a57aa05f515f0a7b0ef5a443b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271013T060000
+DTEND;TZID=Europe/Warsaw:20271013T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2333b12793725ec71599b20650ca8e01@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271013T063000
+DTEND;TZID=Europe/Warsaw:20271013T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f28e8bd4b24de634bd0c2098a16795c1@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271027T060000
+DTEND;TZID=Europe/Warsaw:20271027T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9e0424eeeb4616342da84a73a6e09e09@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271027T063000
+DTEND;TZID=Europe/Warsaw:20271027T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:28d1ad9f811951609636a2bb3fa934d3@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271104T061500
+DTEND;TZID=Europe/Warsaw:20271104T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Facimiech\nG
+ mina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6fbf277434903438baf918c3faaf2864@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271104T064500
+DTEND;TZID=Europe/Warsaw:20271104T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Facimiec
+ h\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4049ff44e47ed29348deec83a46a341@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271110T060000
+DTEND;TZID=Europe/Warsaw:20271110T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d645b8842da253729c4406fa39160ed9@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271110T063000
+DTEND;TZID=Europe/Warsaw:20271110T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6a4142d59f7940762111c7e91b018368@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271124T060000
+DTEND;TZID=Europe/Warsaw:20271124T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:54965d0b10f748c5a250da894364631c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271124T063000
+DTEND;TZID=Europe/Warsaw:20271124T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Facimiech\nGm
+ ina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c4ddda8236c80907ae063a52ff9798cd@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271201T061500
+DTEND;TZID=Europe/Warsaw:20271201T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Facimiech\nG
+ mina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:478056e5387bdbea784d3226c7e5123b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271201T070000
+DTEND;TZID=Europe/Warsaw:20271201T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Faci
+ miech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0ed9b3e40e16aee4b104a1655cd439d3@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271208T060000
+DTEND;TZID=Europe/Warsaw:20271208T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b1b07864adcf25a9fb6f8ed33c599b8@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271222T060000
+DTEND;TZID=Europe/Warsaw:20271222T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Facim
+ iech\nGmina Skawina
+LOCATION:Facimiech\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
 END:VALARM
 END:VEVENT
 END:VCALENDAR

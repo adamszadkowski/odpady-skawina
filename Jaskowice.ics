@@ -1,10 +1,11 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Gmina Skawina//Harmonogram Odpadów 2026//PL
+PRODID:-//Gmina Skawina//Harmonogram Odpadów 2026–2027//PL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Odpady - Jaskowice
-X-WR-CALDESC:Harmonogram odbioru odpadów komunalnych w sołectwie Jaskowice, Gmina Skawina 2026
+X-WR-CALDESC:Harmonogram odbioru odpadów komunalnych w sołectwie Jaskowic
+ e, Gmina Skawina 2026–2027
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VTIMEZONE
 TZID:Europe/Warsaw
@@ -1109,6 +1110,1178 @@ BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
 DESCRIPTION:Jutro odbiór: Choinki
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:106544c34dda95c1544b5ebcf051d32c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270112T060000
+DTEND;TZID=Europe/Warsaw:20270112T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d91674b6cc9053ec2e5e76d783bbdab8@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270112T061500
+DTEND;TZID=Europe/Warsaw:20270112T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Jaśkowice\n
+ Gmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3ae276f55847500450838a02b36b45a@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270126T060000
+DTEND;TZID=Europe/Warsaw:20270126T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d95605777a482f2b5853afa1f7cc54c5@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270209T060000
+DTEND;TZID=Europe/Warsaw:20270209T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6fb15f112bb06990e24a54d88e9eec1d@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270209T061500
+DTEND;TZID=Europe/Warsaw:20270209T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Jaśkowice\n
+ Gmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c2cadf234db2b2404ed3bc62dc40aca8@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270209T064500
+DTEND;TZID=Europe/Warsaw:20270209T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Jaśkowi
+ ce\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:975336d2410d502fb4881bbd0ec8be39@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270209T071500
+DTEND;TZID=Europe/Warsaw:20270209T073000
+SUMMARY:🎄 Choinki
+DESCRIPTION:Odbiór odpadów - Choinki\nMiejscowość: Jaśkowice\nGmina Sk
+ awina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Choinki
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Choinki
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:374400e64d2a1c6e319cb942441d3f37@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270223T060000
+DTEND;TZID=Europe/Warsaw:20270223T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6df4bf7219854f6a5ac7d37f97dde345@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270309T060000
+DTEND;TZID=Europe/Warsaw:20270309T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f2b87a15ea98234638a2fd5b8aa02cd2@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270309T061500
+DTEND;TZID=Europe/Warsaw:20270309T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Jaśkowice\n
+ Gmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0458ced9712923ec9415f4b7706a6263@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270309T070000
+DTEND;TZID=Europe/Warsaw:20270309T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Jaś
+ kowice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d43f9dfaf57025ee3d061f2ae52cf6a1@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270323T060000
+DTEND;TZID=Europe/Warsaw:20270323T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b39a566a097e8ba03fdfa977fae2949c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270406T060000
+DTEND;TZID=Europe/Warsaw:20270406T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7105bc5dd881c640d8ce4f1848ee9e79@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270406T063000
+DTEND;TZID=Europe/Warsaw:20270406T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d6ee22f3b28750678422688415cffdf6@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270413T061500
+DTEND;TZID=Europe/Warsaw:20270413T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Jaśkowice\n
+ Gmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e7c960d3f2f6750461a0d98f82f2e99d@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270420T060000
+DTEND;TZID=Europe/Warsaw:20270420T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:34a33e35857ce6e4254f4e40bb907a0b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270420T063000
+DTEND;TZID=Europe/Warsaw:20270420T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37352dd9169a9fc7539eaa29f136adfa@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270505T060000
+DTEND;TZID=Europe/Warsaw:20270505T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:216dd49809340aa76d0987538e4109e9@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270505T063000
+DTEND;TZID=Europe/Warsaw:20270505T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7ac758e5240c8fcca607c095f5993e57@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270511T061500
+DTEND;TZID=Europe/Warsaw:20270511T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Jaśkowice\n
+ Gmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c6c2ef33e8d609981022da7789e1d64a@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270511T064500
+DTEND;TZID=Europe/Warsaw:20270511T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Jaśkowi
+ ce\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8b0c1bb87ca358f194a8bfcf19879e38@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270518T060000
+DTEND;TZID=Europe/Warsaw:20270518T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:36d477cea9e148e45b40efd006eebc8b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270518T063000
+DTEND;TZID=Europe/Warsaw:20270518T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a4fc679473daca0cda73f04be26470e4@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270601T060000
+DTEND;TZID=Europe/Warsaw:20270601T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:330ead3d54278c1f67fe916b8ec26194@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270601T063000
+DTEND;TZID=Europe/Warsaw:20270601T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f9e2a64967f9836f7f73d789333d7263@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270608T061500
+DTEND;TZID=Europe/Warsaw:20270608T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Jaśkowice\n
+ Gmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:98b87f981c16f3390a9879d725d1674c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270608T070000
+DTEND;TZID=Europe/Warsaw:20270608T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Jaś
+ kowice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cd16b5a608f31ce10e2b133f018fdf32@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270615T060000
+DTEND;TZID=Europe/Warsaw:20270615T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1077100928cb4e99c2f745107d212b99@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270615T063000
+DTEND;TZID=Europe/Warsaw:20270615T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bb55952a7247a8eed51aa9693d346285@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270629T060000
+DTEND;TZID=Europe/Warsaw:20270629T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina\nTrzeci termin odbioru odpadów zmieszanych dotyczy m
+ ieszkańców oraz podmiotów gospodarczych z deklaracją co dwa tygodnie.
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:13f3af4d814b77fbe6177d30f7ca90e2@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270629T063000
+DTEND;TZID=Europe/Warsaw:20270629T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0199fd6ab24f1de1c9e9f684bed24f17@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270713T060000
+DTEND;TZID=Europe/Warsaw:20270713T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6795a0d83a09de54da65259481315007@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270713T061500
+DTEND;TZID=Europe/Warsaw:20270713T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Jaśkowice\n
+ Gmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a7678f9d3151ed4fecbfa99f1137986@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270713T063000
+DTEND;TZID=Europe/Warsaw:20270713T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:59813f5b9cccfb79d54faf055e07dfeb@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270727T060000
+DTEND;TZID=Europe/Warsaw:20270727T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:00b01787b3db8e395d730542ba06a9bc@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270727T063000
+DTEND;TZID=Europe/Warsaw:20270727T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:66df31f899f5a25aebfad10da8798949@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270810T060000
+DTEND;TZID=Europe/Warsaw:20270810T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85adab1321ce2d34d9fc922020f29e99@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270810T061500
+DTEND;TZID=Europe/Warsaw:20270810T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Jaśkowice\n
+ Gmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:69a83cad6aa7d3a2fd73201c8a1af6e4@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270810T063000
+DTEND;TZID=Europe/Warsaw:20270810T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3c4e18589bc64a94812da66598019e4a@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270810T064500
+DTEND;TZID=Europe/Warsaw:20270810T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Jaśkowi
+ ce\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b6f733c825803c10eb8aa5b2f8773e1@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270824T060000
+DTEND;TZID=Europe/Warsaw:20270824T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7f3fe5c067fa41364b92236ffc6cdc5c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270824T063000
+DTEND;TZID=Europe/Warsaw:20270824T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4c539d2b0c036a87cd8d2034743875fb@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270907T060000
+DTEND;TZID=Europe/Warsaw:20270907T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:87c82e509ea68bad1bac4cab657a9290@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270907T063000
+DTEND;TZID=Europe/Warsaw:20270907T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:03607d77187f979e16aa808774183914@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270914T061500
+DTEND;TZID=Europe/Warsaw:20270914T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Jaśkowice\n
+ Gmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e2103b2131ba4e13685d46e8b13114fb@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270914T070000
+DTEND;TZID=Europe/Warsaw:20270914T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Jaś
+ kowice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7758dd96003dce81fc71f7ab05356a15@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270921T060000
+DTEND;TZID=Europe/Warsaw:20270921T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:449cc6c59f76bba8a08a0bc7c4295dd7@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270921T063000
+DTEND;TZID=Europe/Warsaw:20270921T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6a813c1021fb043a6a5925037d2c8736@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271005T060000
+DTEND;TZID=Europe/Warsaw:20271005T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6a6c55f92abed2d94c484d02a071cf24@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271005T063000
+DTEND;TZID=Europe/Warsaw:20271005T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d04b3338af942f60563124965fddcbf7@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271012T061500
+DTEND;TZID=Europe/Warsaw:20271012T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Jaśkowice\n
+ Gmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0e6cc4ef8df6a099fd0ab19692845a3f@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271019T060000
+DTEND;TZID=Europe/Warsaw:20271019T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:95b14f0af2490cf85adc312ad9d24f2a@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271019T063000
+DTEND;TZID=Europe/Warsaw:20271019T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc11b2f0d22dd3ce1f1f4001c576620a@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271103T060000
+DTEND;TZID=Europe/Warsaw:20271103T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:da5b8af46d60756748efed619e6c7539@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271103T063000
+DTEND;TZID=Europe/Warsaw:20271103T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:72411c8cad6090587a85e3cda6561991@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271109T061500
+DTEND;TZID=Europe/Warsaw:20271109T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Jaśkowice\n
+ Gmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c0746ffa5004937a529e9b2220458a55@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271109T064500
+DTEND;TZID=Europe/Warsaw:20271109T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Jaśkowi
+ ce\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2dd23557246b9ecb8b28852cb742bf5b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271116T060000
+DTEND;TZID=Europe/Warsaw:20271116T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:84bf684bb5b9595a07cb848b15b7adf8@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271116T063000
+DTEND;TZID=Europe/Warsaw:20271116T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bede2a3e1923a0a15d121553305c2dad@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271130T060000
+DTEND;TZID=Europe/Warsaw:20271130T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina\nTrzeci termin odbioru odpadów zmieszanych dotyczy m
+ ieszkańców oraz podmiotów gospodarczych z deklaracją co dwa tygodnie.
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:626d2b707b3bcccecc52c549740f3a00@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271130T063000
+DTEND;TZID=Europe/Warsaw:20271130T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Jaśkowice\nG
+ mina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b39f233eb5f9753e1c7ad06686707fd5@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271214T060000
+DTEND;TZID=Europe/Warsaw:20271214T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:284d726f09bc5405c0d2c65d5f3398d4@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271214T061500
+DTEND;TZID=Europe/Warsaw:20271214T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Jaśkowice\n
+ Gmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:103b39e07dcc78d41d332ed8b8782a1c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271214T070000
+DTEND;TZID=Europe/Warsaw:20271214T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Jaś
+ kowice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e0b1311c69137f3e62a9d7fa73b21f3@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271228T060000
+DTEND;TZID=Europe/Warsaw:20271228T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Jaśk
+ owice\nGmina Skawina
+LOCATION:Jaśkowice\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
 END:VALARM
 END:VEVENT
 END:VCALENDAR

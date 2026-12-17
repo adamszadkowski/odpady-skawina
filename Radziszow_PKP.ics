@@ -1,0 +1,1247 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gmina Skawina//Harmonogram Odpadów 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady - Radziszów (PKP)
+X-WR-CALDESC:Harmonogram odbioru odpadów komunalnych dla lokalizacji Radzi
+ szów (PKP)\, Gmina Skawina 2027
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VTIMEZONE
+TZID:Europe/Warsaw
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8815b187fbfd9a6de9d0ae65d8ed4cff@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270114T060000
+DTEND;TZID=Europe/Warsaw:20270114T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa025d03788a98b8201345b962dfd5a0@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270128T060000
+DTEND;TZID=Europe/Warsaw:20270128T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b5be68d791529db8378c466e57e0f72@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270128T061500
+DTEND;TZID=Europe/Warsaw:20270128T063000
+SUMMARY:♻️ Surowce wtórne (PKP)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Ra
+ dziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5ea5b6b66d5244579cf8384da9ba3315@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270211T060000
+DTEND;TZID=Europe/Warsaw:20270211T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2df4ef947e8daa90e7e3ae393c306804@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270211T071500
+DTEND;TZID=Europe/Warsaw:20270211T073000
+SUMMARY:🎄 Choinki
+DESCRIPTION:Odbiór odpadów - Choinki\nObszar odbioru: część Radziszowa
+  po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Radziszów
+ \nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Choinki
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Choinki
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:669e0e1c41ec8fc7e4d5fcbd8a950546@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270225T060000
+DTEND;TZID=Europe/Warsaw:20270225T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:511d2d33c0e27b603284cef48a37d2c9@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270225T061500
+DTEND;TZID=Europe/Warsaw:20270225T063000
+SUMMARY:♻️ Surowce wtórne (PKP)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Ra
+ dziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e2b93448b6ed537910952dfa44bcdf2c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270225T064500
+DTEND;TZID=Europe/Warsaw:20270225T070000
+SUMMARY:👕 Odzież i tekstylia (PKP)
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nObszar odbioru: częś
+ ć Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8bc7fbfa9ef49b52c1ed3595799f332c@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270311T060000
+DTEND;TZID=Europe/Warsaw:20270311T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b620aae2d7b1b7cc8c08bd9e4ca497a0@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270325T060000
+DTEND;TZID=Europe/Warsaw:20270325T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:015787e2810f5b735d30fac6906639cf@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270325T061500
+DTEND;TZID=Europe/Warsaw:20270325T063000
+SUMMARY:♻️ Surowce wtórne (PKP)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Ra
+ dziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:333a79f640020e95b74073814e24d284@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270325T070000
+DTEND;TZID=Europe/Warsaw:20270325T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe (PKP)
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nObszar odbioru: cz
+ ęść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscow
+ ość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4fa4b426f8bc08b2fec31d2216360099@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270408T060000
+DTEND;TZID=Europe/Warsaw:20270408T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7cb9489ae52593149046bae089cfc07c@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270408T063000
+DTEND;TZID=Europe/Warsaw:20270408T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:004fa9b0355168fffef573dbe4ef049e@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270422T060000
+DTEND;TZID=Europe/Warsaw:20270422T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:87f4ade0d81eea652917d3bec2a6f674@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270422T061500
+DTEND;TZID=Europe/Warsaw:20270422T063000
+SUMMARY:♻️ Surowce wtórne (PKP)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Ra
+ dziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:92fd3e12cfe9004ec1ca1dc094bf5ba5@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270422T063000
+DTEND;TZID=Europe/Warsaw:20270422T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25de6d8bb6c9193676c250017b6de0c7@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270507T060000
+DTEND;TZID=Europe/Warsaw:20270507T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b4e441cba51968350898fdbdf4157665@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270507T063000
+DTEND;TZID=Europe/Warsaw:20270507T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffd9ac18f5cec7d63eb596939e467b53@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270520T060000
+DTEND;TZID=Europe/Warsaw:20270520T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71fe8751c931bd97bd24d4735a6bd13b@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270520T063000
+DTEND;TZID=Europe/Warsaw:20270520T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff5055cfa16a76520b638a20cf1ee24c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270529T061500
+DTEND;TZID=Europe/Warsaw:20270529T063000
+SUMMARY:♻️ Surowce wtórne (PKP)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Ra
+ dziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:382534f54d3d9fcd0e40738c0e12a892@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270529T064500
+DTEND;TZID=Europe/Warsaw:20270529T070000
+SUMMARY:👕 Odzież i tekstylia (PKP)
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nObszar odbioru: częś
+ ć Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8fea8183bc81f8d50382b4b797b3b251@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270603T060000
+DTEND;TZID=Europe/Warsaw:20270603T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1577638938f28ba4e8732cbd019ded@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270603T063000
+DTEND;TZID=Europe/Warsaw:20270603T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:56c81b6f3f82afaf1b7a38715fd2cefa@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270617T060000
+DTEND;TZID=Europe/Warsaw:20270617T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d44504ac175ff071b8b93aba76cc4dcf@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270617T063000
+DTEND;TZID=Europe/Warsaw:20270617T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:46156573ca2b5e58287718b4be3f01ff@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270624T061500
+DTEND;TZID=Europe/Warsaw:20270624T063000
+SUMMARY:♻️ Surowce wtórne (PKP)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Ra
+ dziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fd8ecc6a06644edeb5de42941e7d09cd@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270624T070000
+DTEND;TZID=Europe/Warsaw:20270624T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe (PKP)
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nObszar odbioru: cz
+ ęść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscow
+ ość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f8059907634a08633260865cc5318a4e@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270701T060000
+DTEND;TZID=Europe/Warsaw:20270701T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:79533dd4d71fb57ec4a08a076ffce187@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270701T063000
+DTEND;TZID=Europe/Warsaw:20270701T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bcc14f3acbec8f6c0ee9c3caff68c8c9@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270715T060000
+DTEND;TZID=Europe/Warsaw:20270715T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5c7bed3778a0bbdf4bb6ba145d75ce3c@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270715T063000
+DTEND;TZID=Europe/Warsaw:20270715T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5e9c68179b87e2c19047505e77c861b2@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270722T061500
+DTEND;TZID=Europe/Warsaw:20270722T063000
+SUMMARY:♻️ Surowce wtórne (PKP)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Ra
+ dziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60a8d47967cb534029a746d24967656b@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270729T060000
+DTEND;TZID=Europe/Warsaw:20270729T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina\nTrzeci termin odbioru odpadów zmieszanyc
+ h dotyczy mieszkańców oraz podmiotów gospodarczych z deklaracją co dwa
+  tygodnie.
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dafc78f5a52cc96a4261b7995f85f40c@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270729T063000
+DTEND;TZID=Europe/Warsaw:20270729T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8e053f25659cfcac73b17a673ad590b5@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270812T060000
+DTEND;TZID=Europe/Warsaw:20270812T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6c0d662845071984f7427a28a6d91009@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270812T063000
+DTEND;TZID=Europe/Warsaw:20270812T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2563312acf420ed24c73bd55b5008620@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270826T060000
+DTEND;TZID=Europe/Warsaw:20270826T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e351be7992f9086fdfbb1d221583488a@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270826T061500
+DTEND;TZID=Europe/Warsaw:20270826T063000
+SUMMARY:♻️ Surowce wtórne (PKP)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Ra
+ dziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:880ddf22f60c9466bd8d15e6336dbff7@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270826T063000
+DTEND;TZID=Europe/Warsaw:20270826T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b0fbeecd679dfadca3520f32cf3b1350@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270826T064500
+DTEND;TZID=Europe/Warsaw:20270826T070000
+SUMMARY:👕 Odzież i tekstylia (PKP)
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nObszar odbioru: częś
+ ć Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:95e0dc0c3cd726ecc80997184a89c36e@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270909T060000
+DTEND;TZID=Europe/Warsaw:20270909T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ab0e14c70f6e06d02ebd3ea7012d9b5a@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270909T063000
+DTEND;TZID=Europe/Warsaw:20270909T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bd6b0eaa32abb20df560dcae66da58c5@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270923T060000
+DTEND;TZID=Europe/Warsaw:20270923T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c1454f144c11f62afb8ecf413f7236ec@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270923T061500
+DTEND;TZID=Europe/Warsaw:20270923T063000
+SUMMARY:♻️ Surowce wtórne (PKP)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Ra
+ dziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f8c9be7a697260c7518a1fe2bd911508@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270923T063000
+DTEND;TZID=Europe/Warsaw:20270923T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa4ed42be7acb6c22b23a49a1045838c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270923T070000
+DTEND;TZID=Europe/Warsaw:20270923T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe (PKP)
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nObszar odbioru: cz
+ ęść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscow
+ ość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5bf0972ba6c0fe6e81c2dc999bd1b41a@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271007T060000
+DTEND;TZID=Europe/Warsaw:20271007T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0404f7efed6a2065d46459ceb2924d02@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271007T063000
+DTEND;TZID=Europe/Warsaw:20271007T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5c8d9ce1aad7a6c6c241120d3fe038db@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271021T060000
+DTEND;TZID=Europe/Warsaw:20271021T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d3b1b7fc661861880ae96225e03d815c@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271021T063000
+DTEND;TZID=Europe/Warsaw:20271021T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5f75b74e7bcc8a7bc33a16f4473c0b8b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271028T061500
+DTEND;TZID=Europe/Warsaw:20271028T063000
+SUMMARY:♻️ Surowce wtórne (PKP)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Ra
+ dziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1147621134e311507356ea72f6a07871@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271105T060000
+DTEND;TZID=Europe/Warsaw:20271105T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:70dacc5425090a7cacc880b262eb2798@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271105T063000
+DTEND;TZID=Europe/Warsaw:20271105T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37edd0bc1bf7aed35f5473fd743042f6@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271118T060000
+DTEND;TZID=Europe/Warsaw:20271118T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:709ee42bc1fe06a8d37a32111cc771dd@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271118T063000
+DTEND;TZID=Europe/Warsaw:20271118T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c127ef092648f2098b56c8cba4564b68@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271125T061500
+DTEND;TZID=Europe/Warsaw:20271125T063000
+SUMMARY:♻️ Surowce wtórne (PKP)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Ra
+ dziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4fde62c59d3b3075f4425ccdb833e294@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271125T064500
+DTEND;TZID=Europe/Warsaw:20271125T070000
+SUMMARY:👕 Odzież i tekstylia (PKP)
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nObszar odbioru: częś
+ ć Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31b6fd21a62a64f1ef00319b1c041f1f@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271202T060000
+DTEND;TZID=Europe/Warsaw:20271202T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb56fd5464ea7ec63b1f98f551f69e9b@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271216T060000
+DTEND;TZID=Europe/Warsaw:20271216T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0613aee36f28bfe934c02318f4806132@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271217T061500
+DTEND;TZID=Europe/Warsaw:20271217T063000
+SUMMARY:♻️ Surowce wtórne (PKP)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowość: Ra
+ dziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:48bbf75b0e5d7daf21e910f735822c5e@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271217T070000
+DTEND;TZID=Europe/Warsaw:20271217T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe (PKP)
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nObszar odbioru: cz
+ ęść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscow
+ ość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe (PKP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:39f3df390bcf3165911222d582a70a28@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271230T060000
+DTEND;TZID=Europe/Warsaw:20271230T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się PKP.\nMiejscowo
+ ść: Radziszów\nGmina Skawina\nTrzeci termin odbioru odpadów zmieszanyc
+ h dotyczy mieszkańców oraz podmiotów gospodarczych z deklaracją co dwa
+  tygodnie.
+LOCATION:Radziszów (PKP)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+END:VCALENDAR

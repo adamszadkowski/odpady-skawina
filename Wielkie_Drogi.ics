@@ -1,0 +1,1183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gmina Skawina//Harmonogram Odpadów 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady - Wielkie Drogi
+X-WR-CALDESC:Harmonogram odbioru odpadów komunalnych dla lokalizacji Wielk
+ ie Drogi\, Gmina Skawina 2027
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VTIMEZONE
+TZID:Europe/Warsaw
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:276d8f0e8a0bc216f82cd8cd46692101@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270107T060000
+DTEND;TZID=Europe/Warsaw:20270107T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:74d00770c140b4c490dd0bb390501ee7@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270107T061500
+DTEND;TZID=Europe/Warsaw:20270107T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Wielkie Drog
+ i\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:84c783297fa2d43c52eaf84da3b6b408@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270120T060000
+DTEND;TZID=Europe/Warsaw:20270120T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d9cdf046e08c3b64bf1d99dcdb85a1d3@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270203T060000
+DTEND;TZID=Europe/Warsaw:20270203T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:198ee043b5c5d895a35f5e0398e6c582@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270203T061500
+DTEND;TZID=Europe/Warsaw:20270203T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Wielkie Drog
+ i\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:83766f9c205f301e3a9a899aea9af31b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270203T064500
+DTEND;TZID=Europe/Warsaw:20270203T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Wielkie 
+ Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b7662fe974d0dadbf3ecfce410d5db3c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270203T071500
+DTEND;TZID=Europe/Warsaw:20270203T073000
+SUMMARY:🎄 Choinki
+DESCRIPTION:Odbiór odpadów - Choinki\nMiejscowość: Wielkie Drogi\nGmina
+  Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Choinki
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Choinki
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:524db0ae79b2f58dfdb6ff063b6599e6@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270217T060000
+DTEND;TZID=Europe/Warsaw:20270217T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:894a374e6edf1bf449b085d90436405e@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270303T060000
+DTEND;TZID=Europe/Warsaw:20270303T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:34f148f9d0dbdfbc4b0956731665a1b8@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270303T061500
+DTEND;TZID=Europe/Warsaw:20270303T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Wielkie Drog
+ i\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:777573e31410a15808170438c5d8e02c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270303T070000
+DTEND;TZID=Europe/Warsaw:20270303T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Wiel
+ kie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:07130fe32006197098ed0dea3345a89b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270317T060000
+DTEND;TZID=Europe/Warsaw:20270317T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d93f0332ef2a9ffeca85ea7b8208de5b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270331T060000
+DTEND;TZID=Europe/Warsaw:20270331T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina\nTrzeci termin odbioru odpadów zmieszanych dotycz
+ y mieszkańców oraz podmiotów gospodarczych z deklaracją co dwa tygodni
+ e.
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ab9ceccd7aefd26dc79e0c2d37a5c520@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270407T061500
+DTEND;TZID=Europe/Warsaw:20270407T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Wielkie Drog
+ i\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:addbff80476221e834dc236d0d8c041b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270414T060000
+DTEND;TZID=Europe/Warsaw:20270414T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7766265582a695df0ab83c140690c905@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270414T063000
+DTEND;TZID=Europe/Warsaw:20270414T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:889cb4328353e8205da74f7770a7bebd@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270428T060000
+DTEND;TZID=Europe/Warsaw:20270428T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa2faaf9d458e00f207e9f32d930ce77@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270428T063000
+DTEND;TZID=Europe/Warsaw:20270428T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:38afd4e6a24aa61079fd734798161780@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270506T061500
+DTEND;TZID=Europe/Warsaw:20270506T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Wielkie Drog
+ i\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1cbfc134c1f886712dbddb7319a70ce0@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270506T064500
+DTEND;TZID=Europe/Warsaw:20270506T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Wielkie 
+ Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d401bad6fb91ee2d4b7c1d77d3e9f44f@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270512T060000
+DTEND;TZID=Europe/Warsaw:20270512T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:48552c07e1d332bdf882b914c4c0d9e5@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270512T063000
+DTEND;TZID=Europe/Warsaw:20270512T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e7893cc3ed9952eee348d12a2df29956@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270526T060000
+DTEND;TZID=Europe/Warsaw:20270526T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a7523f96badcae983ccf75f774235905@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270526T063000
+DTEND;TZID=Europe/Warsaw:20270526T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0e6002150fff7f1ee8656465323a498d@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270602T061500
+DTEND;TZID=Europe/Warsaw:20270602T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Wielkie Drog
+ i\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6819be0b5c6aaab5365d5d50da0e10b2@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270602T070000
+DTEND;TZID=Europe/Warsaw:20270602T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Wiel
+ kie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20e8d3b0ee2a8fe3a6199305ea418fe5@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270609T060000
+DTEND;TZID=Europe/Warsaw:20270609T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0064a8fb12c52dccceaf47e7bc13b356@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270609T063000
+DTEND;TZID=Europe/Warsaw:20270609T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0afa4085907a1a3c8a5b4fe4ba0a6397@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270623T060000
+DTEND;TZID=Europe/Warsaw:20270623T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bffa3c88611e0a7647641eb9de35c4ff@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270623T063000
+DTEND;TZID=Europe/Warsaw:20270623T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1bb6e680e46ae45f343d138443aeee8a@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270707T060000
+DTEND;TZID=Europe/Warsaw:20270707T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:48bda158e43045262d7f1363e84141e8@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270707T061500
+DTEND;TZID=Europe/Warsaw:20270707T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Wielkie Drog
+ i\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a6d746459e0a046d8670c5bcb05733b8@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270707T063000
+DTEND;TZID=Europe/Warsaw:20270707T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:56bc867cb71a7212ef929694e13fbf0c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270721T060000
+DTEND;TZID=Europe/Warsaw:20270721T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b6598224bba9948b1d61b18a70162390@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270721T063000
+DTEND;TZID=Europe/Warsaw:20270721T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:477219a8b51a0e28d6e059be828c832c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270804T060000
+DTEND;TZID=Europe/Warsaw:20270804T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3c22175e2a7e1aa20b5cebc5071c6a1c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270804T061500
+DTEND;TZID=Europe/Warsaw:20270804T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Wielkie Drog
+ i\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f1b0f5257ed98c0a04867e574552944a@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270804T063000
+DTEND;TZID=Europe/Warsaw:20270804T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f167ebb99fac78ae6d8f1896b9b202df@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270804T064500
+DTEND;TZID=Europe/Warsaw:20270804T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Wielkie 
+ Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:82b9e4f0278f8f3c5373ea1aa021f639@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270818T060000
+DTEND;TZID=Europe/Warsaw:20270818T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bb66135e29067909c46181b3869e2a6e@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270818T063000
+DTEND;TZID=Europe/Warsaw:20270818T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25530e1be9292fdc0e026758aec289f1@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270901T060000
+DTEND;TZID=Europe/Warsaw:20270901T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:703faa5922dae4a9b8e7bd4895349ded@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270901T061500
+DTEND;TZID=Europe/Warsaw:20270901T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Wielkie Drog
+ i\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2d2c8582463c7c27378da22157dc7444@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270901T063000
+DTEND;TZID=Europe/Warsaw:20270901T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0c0c20280b6b90705a1b75e629e3f480@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270901T070000
+DTEND;TZID=Europe/Warsaw:20270901T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Wiel
+ kie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6178a2e57a5ccb804ac0f76d0d04adc4@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270915T060000
+DTEND;TZID=Europe/Warsaw:20270915T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d0c5c41e8f2387521f197779c775d70@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270915T063000
+DTEND;TZID=Europe/Warsaw:20270915T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:294930d75e99e936230dbc88000b7470@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270929T060000
+DTEND;TZID=Europe/Warsaw:20270929T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina\nTrzeci termin odbioru odpadów zmieszanych dotycz
+ y mieszkańców oraz podmiotów gospodarczych z deklaracją co dwa tygodni
+ e.
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0e8bc0ab75b78d951fe2edc46d3d3f6b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270929T063000
+DTEND;TZID=Europe/Warsaw:20270929T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7517953e78367384608a9e7818e8308b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271006T061500
+DTEND;TZID=Europe/Warsaw:20271006T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Wielkie Drog
+ i\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e818360395e1d9d242648ea801572080@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271013T060000
+DTEND;TZID=Europe/Warsaw:20271013T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:841178c5b2163e1465185bebcc81397b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271013T063000
+DTEND;TZID=Europe/Warsaw:20271013T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a2b7277d51e1a01b6e4ca0127200417@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271027T060000
+DTEND;TZID=Europe/Warsaw:20271027T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f4b531b5019c5a494bcec31622b1724b@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271027T063000
+DTEND;TZID=Europe/Warsaw:20271027T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:64361419d7910b028deb6a96829308ea@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271104T061500
+DTEND;TZID=Europe/Warsaw:20271104T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Wielkie Drog
+ i\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:929c9d1325f2bbcec316231aec31d55f@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271104T064500
+DTEND;TZID=Europe/Warsaw:20271104T070000
+SUMMARY:👕 Odzież i tekstylia
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nMiejscowość: Wielkie 
+ Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:75f1d92d1844a991564803758478bc24@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271110T060000
+DTEND;TZID=Europe/Warsaw:20271110T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3813525315e6a569edf21e15c6a41117@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271110T063000
+DTEND;TZID=Europe/Warsaw:20271110T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c71e7e35c712a511421d6d986c8e0838@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271124T060000
+DTEND;TZID=Europe/Warsaw:20271124T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4f684487334593212b4bc51d420f5d5e@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271124T063000
+DTEND;TZID=Europe/Warsaw:20271124T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nMiejscowość: Wielkie Drogi
+ \nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:848f333bc5acdd4e0a006382c3cb8be2@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271201T061500
+DTEND;TZID=Europe/Warsaw:20271201T063000
+SUMMARY:♻️ Surowce wtórne
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nMiejscowość: Wielkie Drog
+ i\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6734bff2242c5003b86182a715e76dbe@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271201T070000
+DTEND;TZID=Europe/Warsaw:20271201T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nMiejscowość: Wiel
+ kie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:00092237638fb6a0009e729cfb33bee5@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271208T060000
+DTEND;TZID=Europe/Warsaw:20271208T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:45e204c19d5042ffc3fca18b7aca86bd@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271222T060000
+DTEND;TZID=Europe/Warsaw:20271222T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nMiejscowość: Wielk
+ ie Drogi\nGmina Skawina
+LOCATION:Wielkie Drogi\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+END:VCALENDAR

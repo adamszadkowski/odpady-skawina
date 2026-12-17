@@ -1,0 +1,1247 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gmina Skawina//Harmonogram Odpadów 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady - Radziszów (kościół)
+X-WR-CALDESC:Harmonogram odbioru odpadów komunalnych dla lokalizacji Radzi
+ szów (kościół)\, Gmina Skawina 2027
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VTIMEZONE
+TZID:Europe/Warsaw
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0cb4122c81965ea97a19a4fcf4b05b71@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270114T060000
+DTEND;TZID=Europe/Warsaw:20270114T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3d2dfbbb673f4f2249dad3b3485f5c92@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270114T061500
+DTEND;TZID=Europe/Warsaw:20270114T063000
+SUMMARY:♻️ Surowce wtórne (kościół)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eaaae250ee6dcb49723d5b22e8a7d29e@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270128T060000
+DTEND;TZID=Europe/Warsaw:20270128T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e5df0a6e4e036745a3b543681d40067a@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270211T060000
+DTEND;TZID=Europe/Warsaw:20270211T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d578a824db57a6a506ab51dc7ddf26cb@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270211T061500
+DTEND;TZID=Europe/Warsaw:20270211T063000
+SUMMARY:♻️ Surowce wtórne (kościół)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad5feb9cc28499d98d031c14d3c82fb5@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270211T064500
+DTEND;TZID=Europe/Warsaw:20270211T070000
+SUMMARY:👕 Odzież i tekstylia (kościół)
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nObszar odbioru: częś
+ ć Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejs
+ cowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a36bd4ca8c980cc820e47de2f8c64921@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270211T071500
+DTEND;TZID=Europe/Warsaw:20270211T073000
+SUMMARY:🎄 Choinki
+DESCRIPTION:Odbiór odpadów - Choinki\nObszar odbioru: część Radziszowa
+  po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowość: Rad
+ ziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Choinki
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Choinki
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:445b4e0786f6614f9271368304064bb8@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270225T060000
+DTEND;TZID=Europe/Warsaw:20270225T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8d7e373fed2f7f9502561de942c63b5b@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270311T060000
+DTEND;TZID=Europe/Warsaw:20270311T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c2426764d09a0bf96a47e9fc1153d31@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270311T061500
+DTEND;TZID=Europe/Warsaw:20270311T063000
+SUMMARY:♻️ Surowce wtórne (kościół)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8390691a039dacb9a0937b8169414ebe@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270311T070000
+DTEND;TZID=Europe/Warsaw:20270311T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe (kościół)
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nObszar odbioru: cz
+ ęść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nM
+ iejscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:093502ea42ca0646864274b646085161@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270325T060000
+DTEND;TZID=Europe/Warsaw:20270325T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7add49246bad4c0f1fe093e1e90daece@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270408T060000
+DTEND;TZID=Europe/Warsaw:20270408T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ee4c8562b05cb2c86d94b635743a737f@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270408T061500
+DTEND;TZID=Europe/Warsaw:20270408T063000
+SUMMARY:♻️ Surowce wtórne (kościół)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c1ee92477a6a30c3c65b272589e6d8a3@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270408T063000
+DTEND;TZID=Europe/Warsaw:20270408T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a1a52f48d5c4d88d03d32849387652e4@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270422T060000
+DTEND;TZID=Europe/Warsaw:20270422T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:74e32ebe6d481d6cfbb310482cceb1cc@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270422T063000
+DTEND;TZID=Europe/Warsaw:20270422T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7b1aaefe6e85a967f1ea94bf803a52e3@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270507T060000
+DTEND;TZID=Europe/Warsaw:20270507T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:221f033a802fb3f182b093843e319214@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270507T063000
+DTEND;TZID=Europe/Warsaw:20270507T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7d6869a0f21c260d4daaabaebbed2d65@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270513T061500
+DTEND;TZID=Europe/Warsaw:20270513T063000
+SUMMARY:♻️ Surowce wtórne (kościół)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7090b7ad017dd0692c9b5af284dd7795@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270513T064500
+DTEND;TZID=Europe/Warsaw:20270513T070000
+SUMMARY:👕 Odzież i tekstylia (kościół)
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nObszar odbioru: częś
+ ć Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejs
+ cowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:297f0ac284f2af739e09d3da0d6bb697@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270520T060000
+DTEND;TZID=Europe/Warsaw:20270520T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:58be9f2d644903f0072f2b746db72502@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270520T063000
+DTEND;TZID=Europe/Warsaw:20270520T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:206a0311c7e6a8a8061f4886839c57bc@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270603T060000
+DTEND;TZID=Europe/Warsaw:20270603T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:39ec511c9169d859ba115e9721893ac6@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270603T063000
+DTEND;TZID=Europe/Warsaw:20270603T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dff5673ec262d6ae85a8a86b6d091cc0@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270610T061500
+DTEND;TZID=Europe/Warsaw:20270610T063000
+SUMMARY:♻️ Surowce wtórne (kościół)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac9eac969cbd51861941f9bf3a8bb58@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270610T070000
+DTEND;TZID=Europe/Warsaw:20270610T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe (kościół)
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nObszar odbioru: cz
+ ęść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nM
+ iejscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0e1031df6ab045016016dfc560c88d93@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270617T060000
+DTEND;TZID=Europe/Warsaw:20270617T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b06615eeae6038e991ae8f9b02618f5e@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270617T063000
+DTEND;TZID=Europe/Warsaw:20270617T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:62bf2261c8e2d175edf00c18a84350d2@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270701T060000
+DTEND;TZID=Europe/Warsaw:20270701T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4f9b1c8aba87ad33edf1a9b7911e89a3@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270701T063000
+DTEND;TZID=Europe/Warsaw:20270701T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:08d314d11383c05b45843a7fabac39d4@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270708T061500
+DTEND;TZID=Europe/Warsaw:20270708T063000
+SUMMARY:♻️ Surowce wtórne (kościół)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba0262247947b14eb7ffb5f857a8d4b4@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270715T060000
+DTEND;TZID=Europe/Warsaw:20270715T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a5cea96b6e7aca2c547c62658ea9e9d4@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270715T063000
+DTEND;TZID=Europe/Warsaw:20270715T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4362b7de0488bbfc2b73a3b6763fd82f@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270729T060000
+DTEND;TZID=Europe/Warsaw:20270729T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina\nTrzeci termin odbioru odpadów zmie
+ szanych dotyczy mieszkańców oraz podmiotów gospodarczych z deklaracją 
+ co dwa tygodnie.
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f4556f11c07a049b51054574c99790a8@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270729T063000
+DTEND;TZID=Europe/Warsaw:20270729T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7b0dbedca51fc39c80a8c8fc62a436fd@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270812T060000
+DTEND;TZID=Europe/Warsaw:20270812T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a88d3060187a9887b03555b763943e6c@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270812T061500
+DTEND;TZID=Europe/Warsaw:20270812T063000
+SUMMARY:♻️ Surowce wtórne (kościół)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3307317132bd89bdb25cddb6999f9b87@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270812T063000
+DTEND;TZID=Europe/Warsaw:20270812T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e368e8c62900cf72b3eebf97f48c8e07@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270812T064500
+DTEND;TZID=Europe/Warsaw:20270812T070000
+SUMMARY:👕 Odzież i tekstylia (kościół)
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nObszar odbioru: częś
+ ć Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejs
+ cowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c43f4fcd4d3934edaa5aa4765694e58f@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270826T060000
+DTEND;TZID=Europe/Warsaw:20270826T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2c62fbd9cbe269f5101e47418b837f3e@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270826T063000
+DTEND;TZID=Europe/Warsaw:20270826T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a82746b7d68169e342dc69cc53a4cf6@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270909T060000
+DTEND;TZID=Europe/Warsaw:20270909T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:543cdbdd5f0f16277d77c4ad4e7365c5@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270909T061500
+DTEND;TZID=Europe/Warsaw:20270909T063000
+SUMMARY:♻️ Surowce wtórne (kościół)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:183c1ad7ec2e8b6fb77eaa115e0605ab@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270909T063000
+DTEND;TZID=Europe/Warsaw:20270909T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4c44f6b7baaff3fcd2d0cc076dde6ad8@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20270909T070000
+DTEND;TZID=Europe/Warsaw:20270909T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe (kościół)
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nObszar odbioru: cz
+ ęść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nM
+ iejscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dee816bc8115d7908b2fdbf266467a0c@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270923T060000
+DTEND;TZID=Europe/Warsaw:20270923T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:de10c6dfa30675fc7106e2a71d0e80c8@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20270923T063000
+DTEND;TZID=Europe/Warsaw:20270923T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7458063da6999b8702d729078393e650@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271007T060000
+DTEND;TZID=Europe/Warsaw:20271007T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b73703fda8a8b18f04f0ffb7f9f2490@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271007T063000
+DTEND;TZID=Europe/Warsaw:20271007T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e3896f34c1a2e6fc610e5590cdde0ae@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271014T061500
+DTEND;TZID=Europe/Warsaw:20271014T063000
+SUMMARY:♻️ Surowce wtórne (kościół)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8eb351b790e88e2ad2fc752c2b66f7ca@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271021T060000
+DTEND;TZID=Europe/Warsaw:20271021T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:97197288d77e1d6e2a033f38c0418408@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271021T063000
+DTEND;TZID=Europe/Warsaw:20271021T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e9406139846b677b715008cbf67bea8d@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271105T060000
+DTEND;TZID=Europe/Warsaw:20271105T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:43e5ca6d750e7f72bef4a712853c8f6e@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271105T063000
+DTEND;TZID=Europe/Warsaw:20271105T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b7b132054cb9567c7f836041b0975b0@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271113T061500
+DTEND;TZID=Europe/Warsaw:20271113T063000
+SUMMARY:♻️ Surowce wtórne (kościół)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:62204abf5d9dc02d663793ca624d91c9@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271113T064500
+DTEND;TZID=Europe/Warsaw:20271113T070000
+SUMMARY:👕 Odzież i tekstylia (kościół)
+DESCRIPTION:Odbiór odpadów - Odzież i tekstylia\nObszar odbioru: częś
+ ć Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejs
+ cowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odzież i tekstylia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odzież i tekstylia (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:add7a3301c6981d59f8037c8be1e65f1@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271118T060000
+DTEND;TZID=Europe/Warsaw:20271118T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:50d910879fdda158b43c8737cbbe940b@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271118T063000
+DTEND;TZID=Europe/Warsaw:20271118T064500
+SUMMARY:🌿 Odpady zielone
+DESCRIPTION:Odbiór odpadów - Odpady zielone\nObszar odbioru: część Rad
+ ziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowoś
+ ć: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zielone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zielone
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:59dc37fb5f8a3f8cc8ce9d68a553a5a4@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271202T060000
+DTEND;TZID=Europe/Warsaw:20271202T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9d19aee5648f8585c1b7c9c074841b5d@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271209T061500
+DTEND;TZID=Europe/Warsaw:20271209T063000
+SUMMARY:♻️ Surowce wtórne (kościół)
+DESCRIPTION:Odbiór odpadów - Surowce wtórne\nObszar odbioru: część Ra
+ dziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMiejscowo
+ ść: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Surowce wtórne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Surowce wtórne (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e8d81cee4d6b4c3721bf73979df53159@skawina.pl
+DTSTAMP:20261217T170624Z
+DTSTART;TZID=Europe/Warsaw:20271209T070000
+DTEND;TZID=Europe/Warsaw:20271209T071500
+SUMMARY:🛋️ Odpady wielkogabarytowe (kościół)
+DESCRIPTION:Odbiór odpadów - Odpady wielkogabarytowe\nObszar odbioru: cz
+ ęść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nM
+ iejscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady wielkogabarytowe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady wielkogabarytowe (kościół)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4820b6ae5bd6fd2510de86c610c7e033@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271216T060000
+DTEND;TZID=Europe/Warsaw:20271216T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5af1428cc9f773f07714cc4b7b055d2@skawina.pl
+DTSTAMP:20261217T171027Z
+DTSTART;TZID=Europe/Warsaw:20271230T060000
+DTEND;TZID=Europe/Warsaw:20271230T061500
+SUMMARY:🗑️ Odpady zmieszane i BIO
+DESCRIPTION:Odbiór odpadów - Odpady zmieszane i BIO\nObszar odbioru: czę
+ ść Radziszowa po stronie Skawinki\, gdzie znajduje się kościół.\nMie
+ jscowość: Radziszów\nGmina Skawina\nTrzeci termin odbioru odpadów zmie
+ szanych dotyczy mieszkańców oraz podmiotów gospodarczych z deklaracją 
+ co dwa tygodnie.
+LOCATION:Radziszów (kościół)\, Gmina Skawina
+CATEGORIES:Odpady,Odpady zmieszane i BIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady zmieszane i BIO
+END:VALARM
+END:VEVENT
+END:VCALENDAR
